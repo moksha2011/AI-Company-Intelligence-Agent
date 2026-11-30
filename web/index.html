@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Company Intelligence Agent</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>AI Company Intelligence Agent</h1>
+    <p class="muted">Researches a company on the web and drafts a report. Check facts before using them.</p>
+    <p id="demo" class="notice" hidden>Demo mode is on: results are fictional sample data.</p>
+    <form id="form">
+      <label for="company">Company name</label>
+      <input id="company" required minlength="2" maxlength="100">
+      <label for="website">Company website (optional)</label>
+      <input id="website" maxlength="200">
+      <label for="offering">What do you offer? (optional, used in the pitch)</label>
+      <textarea id="offering" rows="3" maxlength="600"></textarea>
+      <button id="submit">Generate report</button>
+    </form>
+    <p id="status" role="status"></p>
+    <div id="report" hidden></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
